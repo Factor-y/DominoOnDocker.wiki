@@ -3,7 +3,8 @@
 * IBM Supported ‘mode’ using RedHat enterprise Linux
 * Undupported ‘mode’ using Centos 7
 
-Technote about Domino support innDocker
+Domino system requirements https://www-01.ibm.com/support/docview.wss?uid=swg27039945
+Technote about Domino support in Docker
 
 # Domino software packages needed for building your images
 
