@@ -4,7 +4,7 @@
 * Undupported ‘mode’ using Centos 7
 
 Domino system requirements https://www-01.ibm.com/support/docview.wss?uid=swg27039945
-Technote about Domino support in Docker
+Technote about Domino support in Docker http://www-01.ibm.com/support/docview.wss?uid=swg22013200
 
 # Domino software packages needed for building your images
 
