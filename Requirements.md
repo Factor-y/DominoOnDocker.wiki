@@ -2,6 +2,7 @@
 
 * IBM Supported ‘mode’ using RedHat enterprise Linux
   * Suggestion for tester/developers, get a [RedHat Developer account](http://developer.redhat.com)
+  * [Instruction for adding Docker to RHEL 7.4](https://access.redhat.com/documentation/en-us/red_hat_enterprise_linux_atomic_host/7/html-single/getting_started_with_containers/#getting_docker_in_rhel_7)
 * Unsupported ‘mode’ using Centos 7
 
 [Domino system requirements](https://www-01.ibm.com/support/docview.wss?uid=swg27039945)<br>
