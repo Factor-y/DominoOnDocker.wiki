@@ -12,7 +12,7 @@
 
 Domino installers cannot be distributed. Bring your own.
 
-Target pagckages are:
+Target packages are:
 
 * IBM Domino 9.0.1 Intel Linux 64 bits (CIQ7ZEN - DOMINO_9.0.1_64_BIT_LIN_XS_EN.tar)
 * IBM Domino 9.0.1 FP10 Intel Linux 64 bits (CNQ2HEN: domino901FP10_linux64_x86.tar)
